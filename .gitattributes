@@ -4,6 +4,10 @@
 *.pdb filter=lfs diff=lfs merge=lfs -text
 *.debug filter=lfs diff=lfs merge=lfs -text
 TccWorlds/Linux/Holodeck/Binaries/Linux/Holodeck filter=lfs diff=lfs merge=lfs -text
+*.sym filter=lfs diff=lfs merge=lfs -text
+git filter=lfs diff=lfs merge=lfs -text
+lfs filter=lfs diff=lfs merge=lfs -text
+track filter=lfs diff=lfs merge=lfs -text
 *.txt filter=lfs diff=lfs merge=lfs -text
 *.so filter=lfs diff=lfs merge=lfs -text
 *.2 filter=lfs diff=lfs merge=lfs -text
@@ -13,7 +17,6 @@ TccWorlds/Linux/Holodeck/Binaries/Linux/Holodeck filter=lfs diff=lfs merge=lfs -
 *.bat filter=lfs diff=lfs merge=lfs -text
 *.sh filter=lfs diff=lfs merge=lfs -text
 /TccWorlds/Linux/Holodeck/Binaries/Linux/Holodeck filter=lfs diff=lfs merge=lfs -text
-*.sym filter=lfs diff=lfs merge=lfs -text
 *.utoc filter=lfs diff=lfs merge=lfs -text
 *.json filter=lfs diff=lfs merge=lfs -text
 *.dll filter=lfs diff=lfs merge=lfs -text
